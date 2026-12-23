@@ -1,0 +1,244 @@
+body {
+    margin: 0;
+    text-align: center;
+    background-color: #f4f5f7;
+}
+
+
+/* Hero Section */
+
+
+.hero {
+    background-image: linear-gradient(to right, rgba(15, 44, 89, 0.9), transparent 75%), 
+                      url("BackgroundImages/unsplash2.1.jpg");
+    background-size: cover;
+    width: auto;
+    height: 580px;
+    display: flex;
+    flex-direction: column;
+    /*align-items: center;*/
+    /*justify-content: left;*/
+}
+
+.hero-text {
+    text-align: left;
+    width: 500px;
+    margin: 65px auto 40px 50px;
+}
+
+#heading {
+    color: #E67E22;
+    /*padding: 5px 10px;*/
+    border-radius: 5px;
+    margin-top: 80px;
+    margin-bottom: 0;
+    font-weight: 600;
+    font-size: 20px;
+    font-family: "Poppins", sans-serif;
+}
+
+#title {
+    color: #F8F9FA;
+    /*padding: 5px 10px;*/
+    border-radius: 5px;
+    margin-top: 0;
+    font-weight: 700;
+    font-size: 50px;
+    font-family: "Playfair Display", serif;
+    margin-bottom: 15px;
+}
+
+#subtitle {
+    color: #FFFFFF;
+    margin-top: 0;
+    font-family: "Poppins", sans-serif;
+    font-size: 15px;
+    width: 350px;
+}
+
+/* Explore Section */
+
+
+.explore, h1 {
+    font-family: "Playfair Display", serif;
+    margin-top: 30px;
+}
+
+.explore-3-places {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+}
+
+#explore-img-1, #place-1 {
+    width: 200px;
+    border-radius: 10px;
+}
+
+#explore-img-1 {
+    border: 3px solid black;
+    box-shadow: 0 0 5px black;
+}
+
+#explore-img-2, #place-2 {
+    width: 200px;
+    border-radius: 10px;
+}
+
+#explore-img-2 {
+    border: 3px solid black;
+    box-shadow: 0 0 5px black;
+}
+
+#explore-img-3, #place-3 {
+    width: 200px;
+    border-radius: 10px;
+}
+
+#explore-img-3 {
+    border: 3px solid black;
+    box-shadow: 0 0 5px black;
+}
+
+.explore-headings {
+    font-family: "Playfair Display", serif;
+    margin: 10px 0 10px 0;
+}
+
+.explore-paras {
+    font-family: "Poppins", sans-serif;
+    margin: 0 0 0 10px;
+    text-align: start;
+}
+
+
+/* Famous Section */
+
+
+.famous, h1 {
+    font-family: "Playfair Display", serif;
+    margin-top: 30px;
+}
+
+.famous-things {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /*align-items: center;*/
+    gap: 20px;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+#famous-streetfood {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    /*max-width: 600px;*/
+    margin: 0 auto;
+}
+
+#food-img {
+    width: 200px;
+    height: auto;
+    flex-shrink: 0;
+    box-shadow: 0 0 5px black;
+}
+
+
+#famous-activities {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: center;
+    /*align-items: center;*/
+    gap: 20px;
+    /*max-width: 600px;*/
+    margin: 0 auto;
+}
+
+#places-img {
+    width: 200px;
+    height: auto;
+    flex-shrink: 0;
+    box-shadow: 0 0 5px black;
+}
+
+.famous-headings {
+    font-family: "Playfair Display", serif;
+    margin-bottom: 10px;
+    text-align: left;
+}
+
+.famous-paras {
+    font-family: "Poppins", sans-serif;
+    margin-top: 10px;
+    text-align: left;
+}
+
+
+/* Travel Guide Section */
+
+
+.travelguide {
+    margin-top: 30px;
+    background-color: #0F2C59;
+    color: white;
+    padding-top: 10px;
+}
+
+.travelguide, h1 {
+    font-family: "Playfair Display", serif;
+}
+
+#guide-controller {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-items: center;
+}
+
+.guide-1 {
+    align-items: center;
+    gap: 20px;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+
+#guide-1-logo {
+    width: 35px;
+}
+
+.guide-2 {
+    align-items: center;
+    gap: 20px;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+#guide-2-logo {
+    width: 50px;
+}
+
+.guide-3 {
+    align-items: center;
+    gap: 20px;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+#guide-3-logo {
+    width: 40px;
+}
+
+.guide-headings {
+    font-family:  "Poppins", sans-serif;
+    font-weight: 600;
+}
+
+.guide-paras {
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    color: lightgray;
+}
